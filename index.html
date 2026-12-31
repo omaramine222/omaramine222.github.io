@@ -17,10 +17,17 @@ section { padding: 1rem 0 2.5rem; }
 section + section { border-top: 1px solid var(--line); }
 h1 { font-size: 1.7rem; line-height: 1.25; margin: 1rem 0 .5rem; }
 h2 { font-size: 1.2rem; line-height: 1.35; margin: 2rem 0 .4rem; }
+h3 { font-size: 1.0625rem; line-height: 1.4; margin: 1rem 0 .3rem; }
 p, ul { margin: .5rem 0; }
 ul { padding-inline-start: 1.3rem; }
 li { margin: .4rem 0; }
 a { color: var(--link); overflow-wrap: anywhere; }
+.table { overflow-x: auto; border: 1px solid var(--line); border-radius: .6rem; margin: .8rem 0; }
+table { border-collapse: collapse; min-width: 40rem; width: 100%; font-size: 1rem; }
+th, td { text-align: start; vertical-align: top; padding: .6rem .8rem; }
+tbody tr { border-top: 1px solid var(--line); }
+thead th { color: var(--soft); }
+tbody th { font-weight: 600; }
 </style>
 </head>
 <body>
@@ -36,11 +43,26 @@ a { color: var(--link); overflow-wrap: anywhere; }
 <p>What costs money is sold by Google Play, on Google's own sheet. How you pay and who you are stays with Google: the game gets no card number, no name and no address. Google tells the game what was bought and when, with a code for that purchase. The code stays in the file on your phone, so that all you paid for is given, and only once. In Google's console we see each order: its number, what was bought and when, the price, the country and the kind of phone, and in some countries the town, for the tax. We use that for the accounts and for giving money back, for nothing else. Google's billing software also sends Google technical reports on how it works. You find your purchases in the Play Store app under Payments and subscriptions. If children play on your phone, the Play Store can ask for your password before every purchase.</p>
 <h2>Ads</h2>
 <p>The ads come from Unity Ads. Children play as well, and the game asks nobody's age. So it treats every player as if they could be a child: before Unity's software starts, the game tells it to choose no ads by who you are or what you did before, not to sell your data, and that nobody has agreed to anything. The game has given up Android's permission for Google's advertising ID, so the software does not get that number. To show the ads, to count them and to stop fraud it collects your IP address (it tells roughly where you are), what you do with the ads, which kind of phone you have, a number it makes up for this copy of the game, and technical reports. It is sent encrypted, and Unity shares it with the companies whose ads it shows. Unity says what it does with it at unity.com/legal/game-player-and-app-user-privacy-policy. We ourselves only see totals, such as how many ads were shown.</p>
+<h2>What Unity's number is for</h2>
+<p>Unity's software needs your IP address and the number it makes up for this copy of the game for a few things only: to show an ad that is not chosen by who you are, to count the ads, to stop fraud, and to follow the law of your country.</p>
+<p>They may not be used to contact anyone, to follow anyone or to build a profile of anyone. To make sure of this, we registered the game with Unity as directed to children, personalised ads are off, and the game has given up the permission for the advertising ID. Unity says in its policy that it keeps these numbers apart and labelled, and limits their use by contract, by rules and by training its staff.</p>
 <h2>Playing with friends</h2>
 <p>In Nearby the phones talk straight to each other over your Wi-Fi or hotspot. The others see your name, your hero and how you play. Nothing of it goes over the internet, and nothing about the others is kept.</p>
 <h2>Reminder and sharing</h2>
 <p>The daily reminder is off until you switch it on, and your phone makes it by itself. SHARE makes a picture with your name in the game and hands it to the app you choose; the game sends it nowhere.</p>
 <h2>How long it is kept, and how to delete it</h2>
+<h3>Why data is kept, and when it is deleted</h3>
+<div class="table" role="region" aria-label="Why data is kept, and when it is deleted" tabindex="0">
+<table>
+<thead><tr><th scope="col">Data</th><th scope="col">Why it is kept</th><th scope="col">When it is deleted</th></tr></thead>
+<tbody>
+<tr><th scope="row">The request for the game's file, at Supabase: IP address, country and time</th><td>To run and protect the service</td><td>After one day</td></tr>
+<tr><th scope="row">IP address, the number of this copy and what you did with the ads, at Unity</th><td>To show and count ads, for the accounts, and to stop fraud</td><td>Within up to 24 months</td></tr>
+<tr><th scope="row">The record of purchases, at Google</th><td>For the accounts, the tax and refunds</td><td>By Google's own rules</td></tr>
+<tr><th scope="row">Your progress and your name in the game, on your phone</th><td>So that you can go on playing</td><td>When you remove the game or clear its data</td></tr>
+</tbody>
+</table>
+</div>
 <ul>
 <li>On your phone: all that the game and its software write there stays until you remove the game or clear its data in Android's settings, and either deletes it: your progress with your name, the codes of your purchases, the reason of the last breakdown, the last picture of SHARE and the number that Unity's software made up.</li>
 <li>The copy in your Google account: each new copy takes the place of the last one. Google deletes it when you switch the backup off in your phone's settings, or when the phone has not been used for more than 57 days.</li>
@@ -68,11 +90,26 @@ a { color: var(--link); overflow-wrap: anywhere; }
 <p>ما يُدفع ثمنه يبيعه متجر Google Play في نافذته هو. طريقة دفعك ومن تكون يبقيان عند Google: لا تحصل اللعبة على رقم بطاقة ولا اسم ولا عنوان. تخبر Google اللعبة بما اشتُري ومتى، مع رمز لهذا الشراء. يبقى الرمز في الملف على هاتفك كي يصلك كل ما دفعت ثمنه، ومرة واحدة فقط. وفي لوحة Google نرى كل طلب: رقمه، وما اشتُري ومتى، والسعر، والبلد، ونوع الهاتف، وفي بعض البلدان المدينة من أجل الضريبة. ولا نستعمل ذلك إلا للحسابات وردّ المال. ويرسل برنامج الدفع إلى Google أيضًا تقارير تقنية عن عمله. تجد مشترياتك في تطبيق متجر Play تحت «الدفعات والاشتراكات». وإذا كان أطفال يلعبون على هاتفك، يستطيع المتجر أن يطلب كلمة السر قبل كل شراء.</p>
 <h2>الإعلانات</h2>
 <p>الإعلانات من Unity Ads. يلعب الأطفال أيضًا، واللعبة لا تسأل أحدًا عن عمره. لذلك تعامل كل لاعب كأنه قد يكون طفلًا: قبل أن يبدأ برنامج Unity تطلب منه اللعبة ألا يختار الإعلانات بحسب من أنت أو ما فعلته من قبل، وألا يبيع بياناتك، وتخبره أن أحدًا لم يوافق على شيء. وقد تخلّت اللعبة عن إذن أندرويد لمعرّف الإعلانات من Google، فلا يحصل البرنامج على هذا الرقم. لعرض الإعلانات وعدّها ومنع الاحتيال يجمع عنوان IP (يدل على مكانك تقريبًا)، وما تفعله مع الإعلانات، ونوع هاتفك، ورقمًا يصنعه لهذه النسخة من اللعبة، وتقارير تقنية. وتُرسل مشفّرة، وتشاركها Unity مع الشركات التي تعرض إعلاناتها. تشرح Unity ما تفعله بها في unity.com/legal/game-player-and-app-user-privacy-policy. أما نحن فلا نرى إلا أعدادًا إجمالية، مثل عدد الإعلانات التي عُرضت.</p>
+<h2>لماذا يُجمع رقم Unity</h2>
+<p>يحتاج برنامج Unity إلى عنوان IP وإلى الرقم الذي يصنعه لهذه النسخة من اللعبة من أجل أمور محددة: عرض إعلان لا يُختار بحسب من أنت، وعدّ الإعلانات، ومنع الاحتيال، واتباع قانون بلدك.</p>
+<p>ولا يجوز استعمالهما للاتصال بأحد أو تتبّعه أو تكوين ملف عنه. ولضمان ذلك سجّلنا اللعبة لدى Unity على أنها موجّهة إلى الأطفال، وأوقفنا الإعلانات المخصصة، وتخلّت اللعبة عن إذن معرّف الإعلانات. وتقول Unity في سياستها إنها تفصل هذه الأرقام وتضع عليها علامة، وتقيّد استعمالها بالعقود والقواعد وتدريب العاملين لديها.</p>
 <h2>اللعب مع الأصدقاء</h2>
 <p>في «معًا» تتخاطب الهواتف مباشرة عبر شبكة الواي فاي أو نقطة الاتصال. يرى الآخرون اسمك وبطلك وكيف تلعب. لا يمر شيء من ذلك عبر الإنترنت، ولا يُحفظ شيء عن الآخرين.</p>
 <h2>التذكير والمشاركة</h2>
 <p>التذكير اليومي متوقف حتى تشغّله، ويصنعه هاتفك بنفسه. زر «مشاركة» يصنع صورة عليها اسمك في اللعبة ويسلّمها إلى التطبيق الذي تختاره، ولا ترسلها اللعبة إلى أي مكان.</p>
 <h2>مدة الحفظ وطريقة الحذف</h2>
+<h3>لماذا تُحفظ البيانات ومتى تُحذف</h3>
+<div class="table" role="region" aria-label="لماذا تُحفظ البيانات ومتى تُحذف" tabindex="0">
+<table>
+<thead><tr><th scope="col">البيانات</th><th scope="col">السبب</th><th scope="col">متى تُحذف</th></tr></thead>
+<tbody>
+<tr><th scope="row">طلب قراءة ملف اللعبة لدى Supabase: عنوان IP والبلد والوقت</th><td>تشغيل الخدمة وحمايتها</td><td>بعد يوم واحد</td></tr>
+<tr><th scope="row">عنوان IP ورقم النسخة وما تفعله مع الإعلانات لدى Unity</th><td>عرض الإعلانات وعدّها، والحسابات، ومنع الاحتيال</td><td>خلال مدة تصل إلى 24 شهرًا</td></tr>
+<tr><th scope="row">سجل المشتريات لدى Google</th><td>الحسابات والضريبة وردّ المال</td><td>بحسب قواعد Google</td></tr>
+<tr><th scope="row">تقدّمك واسمك في اللعبة على هاتفك</th><td>متابعة اللعب</td><td>عند حذف اللعبة أو مسح بياناتها</td></tr>
+</tbody>
+</table>
+</div>
 <ul>
 <li>على هاتفك: كل ما تكتبه اللعبة وبرامجها هناك يبقى حتى تحذف اللعبة أو تمسح بياناتها من إعدادات أندرويد، وكل من الأمرين يحذفه: تقدّمك مع اسمك، ورموز مشترياتك، وسبب آخر عطل، وآخر صورة للمشاركة، والرقم الذي صنعه برنامج Unity.</li>
 <li>النسخة في حسابك على Google: كل نسخة جديدة تحل محل السابقة. وتحذفها Google حين توقف النسخ الاحتياطي من إعدادات هاتفك، أو إذا لم يُستعمل الهاتف أكثر من 57 يومًا.</li>
